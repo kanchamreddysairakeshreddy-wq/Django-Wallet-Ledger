@@ -1,4 +1,4 @@
-t# Digital Wallet System
+ Digital Wallet System
 
 A robust, ledger-based digital wallet system built with Django and PostgreSQL. This project implements a double-entry accounting system to ensure financial integrity and data auditability.
 
